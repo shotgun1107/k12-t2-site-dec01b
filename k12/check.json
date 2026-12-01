@@ -1,0 +1,11 @@
+{
+  "tests": [
+    [
+      "python3",
+      "-B",
+      "test_site.py"
+    ]
+  ],
+  "locks": [],
+  "migration_check": null
+}
